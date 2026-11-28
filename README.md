@@ -1,11 +1,10 @@
 ### ✦ about
 
 IT Technician & Internet Systems Graduate at [IFSP](https://www.ifsp.edu.br/)<br>
-Daily work with `IT support` and `infrastructure`<br>
 
 ### ✦ tech stack
 
-`HTML` ・ `CSS` ・ `JavaScript` ・ `Java` ・ `Python` ・ `MySQL` ・ `Git`
+`HTML` ・ `CSS` ・ `Java` ・ `C` ・ `C++` ・ `JavaScript` ・ `Python` ・ `MySQL` ・ `Git`
 
 ### ✦ contact
 

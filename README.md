@@ -1,6 +1,6 @@
 ### ✦ about
 
-IT Technician & Internet Systems Graduate at [IFSP](https://www.ifsp.edu.br/)<br>
+IT Technician & Internet Systems Graduate<br>
 
 ### ✦ tech stack
 
